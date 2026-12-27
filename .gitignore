@@ -1,0 +1,4 @@
+# Godot 4 自动生成的缓存
+.godot/
+/android/
+*.tmp

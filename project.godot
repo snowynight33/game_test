@@ -1,0 +1,27 @@
+; Engine configuration file.
+; 使用 Godot 4.x 打开本文件所在目录即可（推荐 4.3 及以上版本）。
+
+config_version=5
+
+[application]
+
+config/name="game_test"
+config/description="多人回合制歼灭对抗游戏（框架阶段）"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+
+GameConfig="*res://scripts/autoload/game_config.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
